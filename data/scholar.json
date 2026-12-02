@@ -2,8 +2,8 @@
   "schema_version": 1,
   "author_id": "dYRENHsAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=dYRENHsAAAAJ&hl=en",
-  "updated_at": "2026-12-01T00:02:42.450586+00:00",
-  "citations": 1170,
+  "updated_at": "2026-12-02T08:58:38.956015+00:00",
+  "citations": 1171,
   "h_index": 14,
   "i10_index": 16,
   "previously_recorded_citations": 1089,
@@ -376,7 +376,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:YsMSGLbcyi4C",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:YsMSGLbcyi4C",
-      "citations": 128,
+      "citations": 127,
       "type": "journal",
       "topic": "medical-imaging"
     },
@@ -400,7 +400,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:W7OEmFMy1HYC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:W7OEmFMy1HYC",
-      "citations": 217,
+      "citations": 218,
       "type": "journal",
       "topic": "affective-ai"
     },
@@ -412,7 +412,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:Tyk-4Ss8FVUC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:Tyk-4Ss8FVUC",
-      "citations": 126,
+      "citations": 127,
       "type": "journal",
       "topic": "sensing-interaction"
     },
