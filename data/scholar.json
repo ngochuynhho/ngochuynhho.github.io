@@ -2,7 +2,7 @@
   "schema_version": 1,
   "author_id": "dYRENHsAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=dYRENHsAAAAJ&hl=en",
-  "updated_at": "2026-12-08T00:30:11.945585+00:00",
+  "updated_at": "2026-12-08T22:22:16.336952+00:00",
   "citations": 1173,
   "h_index": 14,
   "i10_index": 16,
@@ -376,7 +376,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:YsMSGLbcyi4C",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:YsMSGLbcyi4C",
-      "citations": 128,
+      "citations": 127,
       "type": "journal",
       "topic": "medical-imaging"
     },
@@ -568,7 +568,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:2osOgNQ5qMEC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:2osOgNQ5qMEC",
-      "citations": 240,
+      "citations": 241,
       "type": "journal",
       "topic": "sensing-interaction"
     },
