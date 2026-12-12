@@ -2,8 +2,8 @@
   "schema_version": 1,
   "author_id": "dYRENHsAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=dYRENHsAAAAJ&hl=en",
-  "updated_at": "2026-12-11T04:22:47.728430+00:00",
-  "citations": 1173,
+  "updated_at": "2026-12-12T04:10:30.794805+00:00",
+  "citations": 1176,
   "h_index": 14,
   "i10_index": 16,
   "previously_recorded_citations": 1089,
@@ -100,7 +100,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:hFOr9nPyWt4C",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:hFOr9nPyWt4C",
-      "citations": 35,
+      "citations": 37,
       "type": "journal",
       "topic": "dementia"
     },
@@ -112,7 +112,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:-f6ydRqryjwC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:-f6ydRqryjwC",
-      "citations": 8,
+      "citations": 7,
       "type": "journal",
       "topic": "affective-ai"
     },
@@ -412,7 +412,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:Tyk-4Ss8FVUC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:Tyk-4Ss8FVUC",
-      "citations": 126,
+      "citations": 127,
       "type": "journal",
       "topic": "sensing-interaction"
     },
@@ -568,7 +568,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:2osOgNQ5qMEC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:2osOgNQ5qMEC",
-      "citations": 241,
+      "citations": 242,
       "type": "journal",
       "topic": "sensing-interaction"
     },
