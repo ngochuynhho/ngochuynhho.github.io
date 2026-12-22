@@ -2,12 +2,48 @@
   "schema_version": 1,
   "author_id": "dYRENHsAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=dYRENHsAAAAJ&hl=en",
-  "updated_at": "2026-12-21T20:13:19.170508+00:00",
-  "citations": 1180,
+  "updated_at": "2026-12-22T17:57:40.529820+00:00",
+  "citations": 1181,
   "h_index": 14,
   "i10_index": 16,
   "previously_recorded_citations": 1089,
   "articles": [
+    {
+      "title": "Machine‐learning Signatures of Brain Aging and Alzheimer’s Disease Show Distinct Associations with Plasma Biomarkers",
+      "authors": "M Gonzales, NH Ho, DH Wang, T Rashid, SR Brandigampala, M Dong, ...",
+      "venue": "Alzheimer's & Dementia 22, 2026",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:iH-uZ7U-co4C",
+      "doi": "",
+      "scholar_id": "dYRENHsAAAAJ:iH-uZ7U-co4C",
+      "citations": null,
+      "type": "other",
+      "topic": "brain-health"
+    },
+    {
+      "title": "Imaging‐guided Transcriptomic Vulnerability Distinguishes Alzheimer’S, Vascular, and Lewy Body Dementia",
+      "authors": "JR Im, CA Zanze, MJ Grothe, DH Wang, D Wang, M Dong, NH Ho, ...",
+      "venue": "Alzheimer's & Dementia 22, 2026",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:r0BpntZqJG4C",
+      "doi": "",
+      "scholar_id": "dYRENHsAAAAJ:r0BpntZqJG4C",
+      "citations": null,
+      "type": "other",
+      "topic": "dementia"
+    },
+    {
+      "title": "Intensive Systolic Blood Pressure Control Reduces Cerebral Small Vessel Disease Burden: Randomized MRI Evidence from SPRINT",
+      "authors": "S Charisis, NM Pajewski, LR Price, NH Ho, T Rashid, DH Wang, Y Zeng, ...",
+      "venue": "Alzheimer's & Dementia 22, 2026",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:j3f4tGmQtD8C",
+      "doi": "",
+      "scholar_id": "dYRENHsAAAAJ:j3f4tGmQtD8C",
+      "citations": null,
+      "type": "other",
+      "topic": "brain-health"
+    },
     {
       "title": "Integration of neuroimaging signatures of aging and Alzheimer's with fluid biomarkers",
       "authors": "MM Gonzales, NH Ho, DH Wang, T Rashid, SR Brandigampala, M Dong, ...",
@@ -232,7 +268,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:4DMP91E08xMC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:4DMP91E08xMC",
-      "citations": 36,
+      "citations": 37,
       "type": "journal",
       "topic": "dementia"
     },
@@ -597,6 +633,43 @@
       "topic": "affective-ai"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "title": "Machine‐learning Signatures of Brain Aging and Alzheimer’s Disease Show Distinct Associations with Plasma Biomarkers",
+      "authors": "M Gonzales, NH Ho, DH Wang, T Rashid, SR Brandigampala, M Dong, ...",
+      "venue": "Alzheimer's & Dementia 22, 2026",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:iH-uZ7U-co4C",
+      "doi": "",
+      "scholar_id": "dYRENHsAAAAJ:iH-uZ7U-co4C",
+      "citations": null,
+      "type": "other",
+      "topic": "brain-health"
+    },
+    {
+      "title": "Imaging‐guided Transcriptomic Vulnerability Distinguishes Alzheimer’S, Vascular, and Lewy Body Dementia",
+      "authors": "JR Im, CA Zanze, MJ Grothe, DH Wang, D Wang, M Dong, NH Ho, ...",
+      "venue": "Alzheimer's & Dementia 22, 2026",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:r0BpntZqJG4C",
+      "doi": "",
+      "scholar_id": "dYRENHsAAAAJ:r0BpntZqJG4C",
+      "citations": null,
+      "type": "other",
+      "topic": "dementia"
+    },
+    {
+      "title": "Intensive Systolic Blood Pressure Control Reduces Cerebral Small Vessel Disease Burden: Randomized MRI Evidence from SPRINT",
+      "authors": "S Charisis, NM Pajewski, LR Price, NH Ho, T Rashid, DH Wang, Y Zeng, ...",
+      "venue": "Alzheimer's & Dementia 22, 2026",
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:j3f4tGmQtD8C",
+      "doi": "",
+      "scholar_id": "dYRENHsAAAAJ:j3f4tGmQtD8C",
+      "citations": null,
+      "type": "other",
+      "topic": "brain-health"
+    }
+  ],
   "status": "ok"
 }
