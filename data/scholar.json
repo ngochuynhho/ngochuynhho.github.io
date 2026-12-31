@@ -2,8 +2,8 @@
   "schema_version": 1,
   "author_id": "dYRENHsAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=dYRENHsAAAAJ&hl=en",
-  "updated_at": "2026-12-30T23:16:20.560747+00:00",
-  "citations": 1185,
+  "updated_at": "2026-12-31T18:42:35.466813+00:00",
+  "citations": 1184,
   "h_index": 14,
   "i10_index": 16,
   "previously_recorded_citations": 1089,
@@ -383,7 +383,7 @@
     {
       "title": "Application of deep recurrent Q network with dueling architecture for optimal sepsis treatment policy",
       "authors": "TC Do, HJ Yang, NH Ho",
-      "venue": "스마트미디어저널= Smart media journal 10 (2), 48-54, 2021",
+      "venue": "Smart Media Journal 10 (2), 48-54, 2021",
       "year": 2021,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:aqlVkmm33-oC",
       "doi": "",
@@ -412,7 +412,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:YsMSGLbcyi4C",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:YsMSGLbcyi4C",
-      "citations": 128,
+      "citations": 127,
       "type": "journal",
       "topic": "medical-imaging"
     },
@@ -436,7 +436,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:W7OEmFMy1HYC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:W7OEmFMy1HYC",
-      "citations": 218,
+      "citations": 219,
       "type": "journal",
       "topic": "affective-ai"
     },
@@ -448,7 +448,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dYRENHsAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dYRENHsAAAAJ:Tyk-4Ss8FVUC",
       "doi": "",
       "scholar_id": "dYRENHsAAAAJ:Tyk-4Ss8FVUC",
-      "citations": 128,
+      "citations": 127,
       "type": "journal",
       "topic": "sensing-interaction"
     },
